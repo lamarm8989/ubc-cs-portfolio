@@ -1,6 +1,6 @@
-# Computer Science, Data Analytics, Research & Leadership Portfolio
+# Academiac, Technical & Leadership Achievements Portfolio
 
-An organized portfolio showcasing hands-on cloud computing, introductory interactive logic, cybersecurity labs, data analytics and dashboards, scientific research, competitions, peer mentorship, school initiatives, and creative digital media.
+Official portfolio documenting verified achievements across cloud computing, cybersecurity, introductory logic, data analytics, scientific research, academic competitions, peer mentorship, and school leadership.
 
 ---
 
@@ -16,15 +16,15 @@ An organized portfolio showcasing hands-on cloud computing, introductory interac
 
 ## 📊 Data Analytics, Cleaning & Interactive Dashboards
 * **Amazon Stock Price Analysis Dashboard:** Built an interactive dashboard visualizing Amazon stock price trends using **Google Sheets** and **Google Looker Studio**.
-  * *Evidence:* `![Amazon Dashboard](./PUT_IMAGE_NAME_HERE.png)` | `[View Dashboard](https://datastudio.google.com/reporting/fe4efe0c-5702-47fa-8920-01c8cf4e40ab)`[span_0](start_span)[span_0](end_span)
+  * *Evidence:* `![Amazon Dashboard](./PUT_IMAGE_NAME_HERE.png)` | `[View Dashboard](https://datastudio.google.com/reporting/fe4efe0c-5702-47fa-8920-01c8cf4e40ab)`
 * **AI Jobs & Salaries Dataset Cleaning (Kaggle):** Cleaned and structured a Kaggle dataset in Google Sheets/Excel by freezing headers, applying auto-filtering, removing duplicate entries, cleaning dates, and standardizing salary figures into `$USD`.
-  * *Evidence:* `![Data Cleaning Sheet](./PUT_IMAGE_NAME_HERE.png)` | `[View Dataset / Sheet](https://docs.google.com/spreadsheets/d/1xB4ou3gjnAxYN3V0ZoQLupTVkQgFjWZGMT-RIM8bN1Y/edit?usp=sharing)`[span_1](start_span)[span_1](end_span)
+  * *Evidence:* `![Data Cleaning Sheet](./PUT_IMAGE_NAME_HERE.png)` | `[View Dataset / Sheet](https://docs.google.com/spreadsheets/d/1xB4ou3gjnAxYN3V0ZoQLupTVkQgFjWZGMT-RIM8bN1Y/edit?usp=sharing)`
 * **Sustainable Fashion Dataset – Exploratory Data Analysis (Kaggle):** Explored an instruction-response dataset for AI-driven eco-friendly fashion recommendations and dataset schema navigation.
   * *Evidence:* `![Sustainable Fashion EDA](./PUT_IMAGE_NAME_HERE.png)` | `[View Link](PUT_URL_HERE)`
 
 ---
 
-## 🔬 Research, Academic Competitions & Honors
+## 🔬 Scientific Research, Competitions & Academic Honors
 * **Physics Research Papers (Scopus Standards):** Prepared two physics research papers aligned with Scopus academic publishing standards (one individual and one collaborative).
   * *Evidence:* `![Physics Research](./PUT_IMAGE_NAME_HERE.png)` | `[View Link](PUT_URL_HERE)`
 * **Cortisol & Sleep Research Paper:** Authored a concise research paper connecting **cortisol** and **sleep** for the research course.
