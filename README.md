@@ -1,3 +1,6 @@
+<img width="1366" height="768" alt="‏‏لقطة الشاشة (2)" src="https://github.com/user-attachments/assets/e3f3cdd2-7a8e-46b1-a443-cf470a39f192" />
+<img width="1366" height="768" alt="‏‏لقطة الشاشة (1)" src="https://github.com/user-attachments/assets/414d7892-183f-428d-8df1-e7a9dafc5618" />
+<img width="1366" height="768" alt="‏‏لقطة الشاشة (1)" src="https://github.com/user-attachments/assets/972ea9b4-7e41-40bc-a10e-614f874fbc27" />
 # Academic, Technical & Leadership Achievements Portfolio
 
 Official portfolio documenting verified achievements across cloud computing, cybersecurity, introductory logic, data analytics, scientific research, academic competitions, peer mentorship, and school leadership.
