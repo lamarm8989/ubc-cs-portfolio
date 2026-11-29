@@ -1,4 +1,4 @@
-# Academiac, Technical & Leadership Achievements Portfolio
+# Academic, Technical & Leadership Achievements Portfolio
 
 Official portfolio documenting verified achievements across cloud computing, cybersecurity, introductory logic, data analytics, scientific research, academic competitions, peer mentorship, and school leadership.
 
@@ -44,6 +44,8 @@ Official portfolio documenting verified achievements across cloud computing, cyb
 ---
 
 ## 🎨 Creative Media, Design & Content Projects
-* **School & Digital Media:** Designed presentations and posters, edited school and fast-paced video clips, produced podcast content, built a dedicated blog, and designed CVs and presentation decks for family, friends, and teachers.
+* **Arabic Language Blog (Team Project Lead):** Built a complete Arabic-language blog independently and led the school group project, combining literary/editorial direction with team coordination and digital execution.
+  * *Evidence:* `![Arabic Blog](./PUT_IMAGE_NAME_HERE.png)` | `[View Blog](PUT_URL_HERE)`
+* **School & Digital Media:** Designed presentations and posters, edited school and fast-paced video clips, produced podcast content, and designed CVs and presentation decks for family, friends, and teachers.
   * *Evidence:* `![Creative Media](./PUT_IMAGE_NAME_HERE.png)` | `[View Link](PUT_URL_HERE)`
 * **Continuous Learning:** Continuously enrolled in diverse summer courses across multiple areas of interest.
