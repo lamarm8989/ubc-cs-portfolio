@@ -6,11 +6,11 @@ Official portfolio documenting verified achievements across cloud computing, cyb
 
 ## 💻 Cloud Computing, Cybersecurity & Computing Fundamentals
 * **AWS Cloud Quest – Cloud Computing Essentials (Amazon S3):** Completed Practice Lab (`17/17`) and DIY task configuring and verifying static website hosting on Amazon S3 (renaming `index.htm` to `waves.htm` inside `website-bucket-c23fdfb0-eb6b`).
-  * *Evidence:* `[Cloud 1]` `[Cloud 2]`
-* **Cybersecurity, Networking & Incident Response (TryHackMe):** Completed practical labs across cybersecurity fundamentals, offensive and defensive security, networking, and digital incident response (`Introduction to Windows IR` completed — 6 tasks, 80 points).
-  * *Evidence:* `[Cyber 1]` `[Cyber 2]`
-* **Introductory Logic & Interactive Behavior:** Practiced inputs and conditional logic in a visual blocks environment (Harvard lecture exercise), linking start events with character movement and edge-bounce behavior.
-  * *Evidence:* `[CS Logic]`
+  * *Evidence:* `[صورة_كلاود_1]` `[صورة_كلاود_2]`
+* **Cybersecurity, Networking & Incident Response (TryHackMe):** Completed practical labs across offensive security, defensive security, and computer science fundamentals on TryHackMe (`Introduction to Windows IR` completed — 6 tasks, 80 points).
+  * *Evidence:* `[صورة_هجومي]` `[صورة_دفاعي]` `[صورة_علم_حاسب]`
+* **Introductory Logic & Interactive Behavior (Scratch – Harvard Lecture):** Practiced inputs and conditional logic in Scratch after watching the Harvard lecture and applied the concepts directly across two interactive setups linking start events with character movement and edge-bounce behavior.
+  * *Evidence:* `[صورة_سكراتش_1]` `[صورة_سكراتش_2]`
 
 ---
 
@@ -25,11 +25,11 @@ Official portfolio documenting verified achievements across cloud computing, cyb
 
 ## 🔬 Scientific Research, Competitions & Academic Honors
 * **Physics Research Papers (Scopus Standards):** Prepared two physics research papers aligned with Scopus academic publishing standards (one individual and one collaborative).
-  * *Evidence:* `[Physics Research]`
+  * *Evidence:* `[صورة_بحث_الفيزياء]`
 * **Cortisol & Sleep Research Paper:** Authored a concise research paper connecting **cortisol** and **sleep** for the research course.
-  * *Evidence:* `[Cortisol & Sleep]` | `[View Research / Padlet](https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/6520601419/b30a92e36836af845a14c9a1eef7ed69/________________________________.pdf?token=_TUw6J0BW78sIYB68G03fZow8li34E8WAoNvtQUJYIuW3Fn37XAgXcP9RcBtfm17WD8-di2geIyy3PbqxSivKP7Jj9yW1OtyIA3lt4FzbeY2mDJTUdgZSuvXQy_1nPgHPxMP_Z0OFMOOyiApT82_jlvKWQKFPoKxiJVqMnNT8cMSbDXc0siITJO2pu336bqTnlW8iFkS46EvD0a7cgkYOVidbpMQnFkxobuO6rQlgupiAXCGp4bMkHtG_GEr_uCVILrNubWsOey-a7SKLKKWpQ==&download=1)`
+  * *Evidence:* `[صورة_بحث_الكورتيزول_والنوم]` | `[View Research / Padlet](https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/6520601419/b30a92e36836af845a14c9a1eef7ed69/________________________________.pdf?token=_TUw6J0BW78sIYB68G03fZow8li34E8WAoNvtQUJYIuW3Fn37XAgXcP9RcBtfm17WD8-di2geIyy3PbqxSivKP7Jj9yW1OtyIA3lt4FzbeY2mDJTUdgZSuvXQy_1nPgHPxMP_Z0OFMOOyiApT82_jlvKWQKFPoKxiJVqMnNT8cMSbDXc0siITJO2pu336bqTnlW8iFkS46EvD0a7cgkYOVidbpMQnFkxobuO6rQlgupiAXCGp4bMkHtG_GEr_uCVILrNubWsOey-a7SKLKKWpQ==&download=1)`
 * **Competitions & Enrichment:** Participated in the **Statistical Knowledge Competition**, completed the **Mawhiba** giftedness assessment and enrichment program, attended **Scientific Olympiad** training (earning a completion certificate and completing a group project), and earned **2 medals in UC MAS** mental arithmetic.
-  * *Evidence:* `[Stats Cert]` `[Olympiad Attendance]` `[Olympiad Work 1]` `[Olympiad Work 2]` `[Olympiad Work 3]`
+  * *Evidence:* `[صورة_شهادة_الاحصاء]` `[صورة_حضور_الاولمبياد]` `[صورة_شغل_الاولمبياد_1]` `[صورة_شغل_الاولمبياد_2]` `[صورة_شغل_الاولمبياد_3]`
 * **High School GPA:** **98.97%** (Grade 10) and **97.47%** (Grade 11).
 
 ---
@@ -45,6 +45,6 @@ Official portfolio documenting verified achievements across cloud computing, cyb
 * **Arabic Language Blog (Team Project Lead – "اللغة العربية هوية وانتماء"):** Built a complete Arabic-language blog independently and led the school group project, combining literary/editorial direction with team coordination and digital execution.
   * *Evidence:* `[View Blog](https://activityproject25.blogspot.com)`
 * **School & Digital Media:** Designed presentations and posters (including *Zootopia*, *Seeds in Flowering Plants*, *Tolerance and Coexistence*, a practical math lesson card, and *Nasama* store branding), edited video clips (including *Elephant Rock*), produced podcast content (*Prominent Arab Figures*), and designed CVs and presentation decks for family, friends, and teachers.
-  * *Evidence:* `[Poster 1]` `[Poster 2]` `[Video Clip]` | `[Presentation Link](https://canva.link/qnmcfs1rv5uc3y7)` | `[Canva Design 2](https://canva.link/v342jmr6wk6nd79)`
+  * *Evidence:* `[صورة_بوستر_1]` `[صورة_بوستر_2]` `[صورة_المقطع]` | `[Presentation Link](https://canva.link/qnmcfs1rv5uc3y7)` | `[Canva Design 2](https://canva.link/v342jmr6wk6nd79)`
 * **Continuous Learning:** Continuously enrolled in diverse summer courses across multiple areas of interest.
 
