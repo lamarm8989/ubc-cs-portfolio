@@ -10,7 +10,9 @@ Official portfolio documenting verified achievements across cloud computing, cyb
 * **Cybersecurity, Networking & Incident Response (TryHackMe):** Completed practical labs across offensive security, defensive security, and computer science fundamentals on TryHackMe (`Introduction to Windows IR` completed — 6 tasks, 80 points).
   * *Evidence:* `[صورة_هجومي]` `[صورة_دفاعي]` `[صورة_علم_حاسب]`
 * **Introductory Logic & Interactive Behavior (Scratch – Harvard Lecture):** Practiced inputs and conditional logic in Scratch after watching the Harvard lecture and applied the concepts directly across two interactive setups linking start events with character movement and edge-bounce behavior.
-  * *Evidence:* `[صورة_سكراتش_1]` `[صورة_سكراتش_2]`
+  * *Evidence:*  ![لقطة الشاشة](لقط(2).png) 
+
+
 
 ---
 
